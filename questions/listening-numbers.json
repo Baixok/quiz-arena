@@ -1,0 +1,15 @@
+{
+  "title": "Listening: Numbers",
+  "group": "Listening",
+  "level": "A1",
+  "description": "ฟังตัวเลขแล้วเลือกคำตอบ (เปิดลำโพงที่เครื่องครู)",
+  "autoSpeak": true,
+  "questions": [
+    { "question": "🔊 Listen. Which number do you hear?", "speak": "fifteen", "choices": ["15", "50", "5", "51"], "answer": "15", "explain": "fifteen = 15, fifty = 50" },
+    { "question": "🔊 Listen. Which number do you hear?", "speak": "thirty", "choices": ["13", "30", "33", "3"], "answer": "30", "explain": "thirteen = 13, thirty = 30" },
+    { "question": "🔊 Listen. Which number do you hear?", "speak": "eighteen", "choices": ["80", "18", "8", "88"], "answer": "18" },
+    { "question": "🔊 Listen. Which number do you hear?", "speak": "one hundred and twelve", "choices": ["112", "120", "102", "1012"], "answer": "112" },
+    { "question": "🔊 Listen. Which number do you hear?", "speak": "forty", "choices": ["14", "40", "44", "4"], "answer": "40" },
+    { "question": "🔊 Listen. Which number do you hear?", "speak": "seventy-six", "choices": ["67", "76", "706", "17"], "answer": "76" }
+  ]
+}

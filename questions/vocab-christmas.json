@@ -1,0 +1,28 @@
+{
+  "title": "Christmas",
+  "group": "Vocabulary",
+  "level": "A1",
+  "description": "คำศัพท์วันคริสต์มาส ดูรูปแล้วเลือกคำ",
+  "questions": [
+    { "picture": "🎄", "question": "What is this?", "choices": ["Christmas tree", "Christmas card", "Christmas bell", "Christmas star"], "answer": "Christmas tree", "time": 15, "explain": "Christmas tree = ต้นคริสต์มาส" },
+    { "picture": "🎅", "question": "Who is this?", "choices": ["Santa Claus", "an elf", "an angel", "a snowman"], "answer": "Santa Claus", "time": 15, "explain": "Santa Claus = ซานตาคลอส" },
+    { "picture": "🎁", "question": "What is this?", "choices": ["a present", "a stocking", "a candle", "a bell"], "answer": "a present", "time": 15, "explain": "present / gift = ของขวัญ" },
+    { "picture": "🦌", "question": "What animal pulls Santa's sleigh?", "choices": ["reindeer", "horse", "goat", "sheep"], "answer": "reindeer", "time": 15, "explain": "reindeer = กวางเรนเดียร์" },
+    { "picture": "⛄", "question": "What is this?", "choices": ["a snowman", "a snowflake", "a snowball", "Santa Claus"], "answer": "a snowman", "time": 15, "explain": "snowman = ตุ๊กตาหิมะ" },
+    { "picture": "🔔", "question": "What is this?", "choices": ["a bell", "a star", "a candle", "a ribbon"], "answer": "a bell", "time": 15, "explain": "bell = ระฆัง — Jingle bells! 🎶" },
+    { "picture": "🕯️", "question": "What is this?", "choices": ["a candle", "a lamp", "a star", "a present"], "answer": "a candle", "time": 15, "explain": "candle = เทียน" },
+    { "picture": "🧦", "question": "Santa puts presents in a big…", "choices": ["stocking", "scarf", "glove", "hat"], "answer": "stocking", "time": 15, "explain": "stocking = ถุงเท้ายาวสำหรับใส่ของขวัญ" },
+    { "picture": "🛷", "question": "What is this?", "choices": ["a sleigh", "a car", "a boat", "a train"], "answer": "a sleigh", "time": 15, "explain": "sleigh = เลื่อนลากบนหิมะ" },
+    { "picture": "❄️", "question": "What is this?", "choices": ["a snowflake", "a star", "a snowman", "ice cream"], "answer": "a snowflake", "time": 15, "explain": "snowflake = เกล็ดหิมะ" },
+    { "picture": "👼", "question": "Who is this?", "choices": ["an angel", "an elf", "a king", "Santa Claus"], "answer": "an angel", "time": 15, "explain": "angel = นางฟ้า / เทวดา" },
+    { "picture": "🧝", "question": "Who helps Santa make toys?", "choices": ["an elf", "an angel", "a snowman", "a reindeer"], "answer": "an elf", "time": 15, "explain": "elf = เอลฟ์ ผู้ช่วยซานตาทำของเล่น" },
+    { "picture": "⭐", "question": "What goes on top of the Christmas tree?", "choices": ["a star", "a sock", "a cookie", "a hat"], "answer": "a star", "time": 15, "explain": "star = ดาว" },
+    { "picture": "🍪", "question": "Children leave ____ and milk for Santa.", "choices": ["cookies", "rice", "noodles", "pizza"], "answer": "cookies", "time": 15, "explain": "cookies = คุกกี้" },
+    { "picture": "🧣", "question": "What is this?", "choices": ["a scarf", "a sock", "a glove", "a ribbon"], "answer": "a scarf", "time": 15, "explain": "scarf = ผ้าพันคอ" },
+    { "picture": "🎀", "question": "What is this?", "choices": ["a ribbon", "a bell", "a candle", "a star"], "answer": "a ribbon", "time": 15, "explain": "ribbon / bow = โบว์" },
+    { "question": "Which picture is a REINDEER?", "choices": ["🦌", "🐎", "🐐", "🐑"], "answer": "🦌", "time": 15, "explain": "🦌 reindeer · 🐎 horse · 🐐 goat · 🐑 sheep" },
+    { "question": "Which picture is a SNOWMAN?", "choices": ["⛄", "🎅", "🧝", "👼"], "answer": "⛄", "time": 15, "explain": "⛄ snowman · 🎅 Santa · 🧝 elf · 👼 angel" },
+    { "question": "Which picture is a PRESENT?", "choices": ["🎁", "🔔", "🕯️", "🧦"], "answer": "🎁", "time": 15, "explain": "🎁 present · 🔔 bell · 🕯️ candle · 🧦 stocking" },
+    { "picture": "🎄🎁🎅", "question": "Christmas Day is on December…", "choices": ["25th", "31st", "1st", "14th"], "answer": "25th", "time": 15, "explain": "Christmas Day = 25 ธันวาคม · Merry Christmas! 🎄" }
+  ]
+}

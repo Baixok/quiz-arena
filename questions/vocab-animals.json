@@ -1,0 +1,16 @@
+{
+  "title": "Animals",
+  "group": "Vocabulary",
+  "level": "A1",
+  "description": "คำศัพท์สัตว์พื้นฐาน",
+  "questions": [
+    { "question": "Which animal has a very long neck?", "choices": ["giraffe", "elephant", "monkey", "tiger"], "answer": "giraffe", "explain": "giraffe = ยีราฟ" },
+    { "question": "\"ช้าง\" in English is…", "choices": ["elephant", "eagle", "rabbit", "horse"], "answer": "elephant" },
+    { "question": "Which animal says \"moo\"?", "choices": ["cow", "dog", "cat", "duck"], "answer": "cow", "explain": "cow = วัว" },
+    { "question": "A ____ can fly.", "choices": ["bird", "fish", "snake", "pig"], "answer": "bird" },
+    { "question": "Which animal lives in water?", "choices": ["fish", "lion", "goat", "bear"], "answer": "fish" },
+    { "question": "The king of the jungle is the…", "choices": ["lion", "mouse", "chicken", "frog"], "answer": "lion", "explain": "lion = สิงโต" },
+    { "question": "\"กระต่าย\" in English is…", "choices": ["rabbit", "turtle", "parrot", "sheep"], "answer": "rabbit" },
+    { "question": "Which animal is the slowest?", "choices": ["turtle", "horse", "cheetah", "dog"], "answer": "turtle", "explain": "turtle = เต่า" }
+  ]
+}

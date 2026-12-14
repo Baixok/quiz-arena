@@ -1,0 +1,16 @@
+{
+  "title": "Irregular Verbs (Past)",
+  "group": "Grammar",
+  "level": "A2",
+  "description": "กริยาช่องที่ 2 ที่ไม่ปกติ",
+  "questions": [
+    { "question": "go → ?", "choices": ["went", "goed", "gone", "going"], "answer": "went", "time": 15 },
+    { "question": "eat → ?", "choices": ["ate", "eated", "eaten", "eat"], "answer": "ate", "time": 15 },
+    { "question": "see → ?", "choices": ["saw", "seed", "seen", "sawed"], "answer": "saw", "time": 15 },
+    { "question": "buy → ?", "choices": ["bought", "buyed", "brought", "buys"], "answer": "bought", "time": 15, "explain": "buy → bought (ซื้อ), bring → brought (นำมา)" },
+    { "question": "I ____ a cake yesterday.", "choices": ["made", "make", "maked", "makes"], "answer": "made" },
+    { "question": "We ____ to the beach last summer.", "choices": ["went", "go", "goes", "gone"], "answer": "went" },
+    { "question": "write → ?", "choices": ["wrote", "writed", "written", "writes"], "answer": "wrote", "time": 15 },
+    { "question": "She ____ a letter to her friend.", "choices": ["sent", "sended", "send", "sends"], "answer": "sent" }
+  ]
+}

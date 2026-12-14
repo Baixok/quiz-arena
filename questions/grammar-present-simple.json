@@ -1,0 +1,16 @@
+{
+  "title": "Present Simple",
+  "group": "Grammar",
+  "level": "A2",
+  "description": "การใช้ Present Simple Tense และการเติม s/es",
+  "questions": [
+    { "question": "She ____ to school every day.", "choices": ["goes", "go", "going", "gone"], "answer": "goes", "explain": "ประธานเอกพจน์ (she) ต้องเติม -es: go → goes" },
+    { "question": "They ____ football on Sundays.", "choices": ["play", "plays", "playing", "is play"], "answer": "play", "explain": "ประธานพหูพจน์ (they) ใช้กริยารูปปกติ" },
+    { "question": "My father ____ coffee.", "choices": ["doesn't drink", "don't drink", "not drink", "isn't drink"], "answer": "doesn't drink", "explain": "he/she/it ใช้ doesn't + กริยารูปปกติ" },
+    { "question": "____ you like pizza?", "choices": ["Do", "Does", "Are", "Is"], "answer": "Do" },
+    { "question": "The sun ____ in the east.", "choices": ["rises", "rise", "rising", "rose"], "answer": "rises", "explain": "ข้อเท็จจริงทั่วไปใช้ Present Simple" },
+    { "question": "\"He watchs TV.\" — Is this sentence correct?", "choices": ["True", "False"], "answer": "False", "fixed": true, "explain": "watch ลงท้ายด้วย -ch ต้องเติม -es → watches" },
+    { "question": "Tom ____ his homework after dinner.", "choices": ["does", "do", "doing", "did"], "answer": "does" },
+    { "question": "Which word goes with Present Simple?", "choices": ["usually", "yesterday", "now", "tomorrow"], "answer": "usually", "explain": "always, usually, often, sometimes, never → Present Simple" }
+  ]
+}
