@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>Quiz Arena — Join</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="phone">
+
+  <section id="join" data-screen class="center" style="flex:1">
+    <div class="logo" style="font-size:2.6rem;margin-bottom:18px">Quiz <span>Arena</span></div>
+    <div class="card" style="width:100%">
+      <input id="pinInput" inputmode="numeric" maxlength="6" placeholder="Game PIN" autocomplete="off">
+      <input id="nameInput" type="text" maxlength="20" placeholder="Nickname" autocomplete="off" style="margin-top:12px">
+      <button id="joinBtn" class="dark" style="width:100%;margin-top:14px;font-size:1.3rem">Enter ▶</button>
+      <div class="error" id="joinErr"></div>
+    </div>
+  </section>
+
+  <section id="wait" data-screen class="hidden center" style="flex:1">
+    <div class="big-emoji" id="waitEmoji">✅</div>
+    <h1 id="waitTitle" style="margin:12px 0 4px">You're in!</h1>
+    <p class="light-muted thai" id="waitText" style="font-size:1.2rem">ดูชื่อของคุณบนจอ แล้วรอครูเริ่มเกม</p>
+    <div class="score-badge" id="waitName"></div>
+  </section>
+
+  <section id="answer" data-screen class="hidden">
+    <div class="status"><span id="pCounter"></span><span id="pTimer"></span></div>
+    <div class="p-question" id="pQuestion"></div>
+    <div class="p-picture hidden" id="pPicture"></div>
+    <img class="p-image hidden" id="pImage" alt="">
+    <div class="answers" id="pAnswers"></div>
+  </section>
+
+  <section id="result" data-screen class="hidden" style="flex:1">
+    <div class="result-screen center" id="resultBox" style="min-height:80vh">
+      <div class="big-emoji" id="resEmoji"></div>
+      <h1 id="resTitle"></h1>
+      <div id="resDetail" class="thai" style="font-size:1.3rem"></div>
+      <div class="score-badge" id="resScore"></div>
+    </div>
+  </section>
+
+</div>
+<script src="/common.js"></script>
+<script src="/play.js"></script>
+</body>
+</html>

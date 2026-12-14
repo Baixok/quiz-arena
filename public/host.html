@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz Arena — Host</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 1. choose a category -->
+  <section id="setup" data-screen>
+    <div class="topbar">
+      <div class="logo">Quiz <span>Arena</span></div>
+      <span class="pill thai">เลือกหมวดหมู่คำถาม</span>
+    </div>
+    <div id="cats"></div>
+    <div class="card" style="margin-top:26px;position:sticky;bottom:12px">
+      <div id="chosen" class="muted thai">ยังไม่ได้เลือกหมวดหมู่</div>
+      <div class="options thai">
+        <label><input type="checkbox" id="optShuffleQ" checked> สลับลำดับคำถาม</label>
+        <label><input type="checkbox" id="optShuffleC" checked> สลับตัวเลือก</label>
+        <label>จำนวนข้อ <input type="number" id="optLimit" min="1" placeholder="ทั้งหมด"></label>
+        <button id="createBtn" disabled style="margin-left:auto">Create game ▶</button>
+      </div>
+      <div class="error" id="setupErr"></div>
+    </div>
+  </section>
+
+  <!-- 2. lobby -->
+  <section id="lobby" data-screen class="hidden center screen">
+    <div class="lobby-grid">
+      <div class="pin-box">
+        <div class="light-muted thai" style="font-size:1.3rem">นักเรียนเข้าเว็บ</div>
+        <div class="join-url" id="joinUrl"></div>
+        <div class="light-muted thai" style="font-size:1.3rem;margin-top:12px">แล้วใส่ Game PIN</div>
+        <div class="pin" id="pin"></div>
+      </div>
+      <div id="qr"></div>
+    </div>
+    <h2 id="lobbyTitle" style="margin:26px 0 0"></h2>
+    <div class="light-muted"><b id="playerCount">0</b> players <span class="thai">(คลิกชื่อเพื่อลบผู้เล่น)</span></div>
+    <div class="players" id="players"></div>
+    <button id="startBtn" style="font-size:1.5rem;padding:16px 40px">Start ▶</button>
+    <div class="error" id="lobbyErr"></div>
+  </section>
+
+  <!-- 3. question / reveal -->
+  <section id="question" data-screen class="hidden center">
+    <div class="topbar" style="width:100%">
+      <span class="pill" id="qCounter"></span>
+      <span class="pill" id="qTitle"></span>
+    </div>
+    <div class="question-text" id="qText"></div>
+    <div class="q-middle">
+      <div class="timer" id="timer">20</div>
+      <img class="q-image hidden" id="qImage" alt="">
+      <div class="q-picture hidden" id="qPicture"></div>
+      <div class="answered-box"><b id="answeredCount">0</b>answers</div>
+    </div>
+    <div class="answers" id="hostAnswers"></div>
+    <div class="explain hidden" id="explain"></div>
+    <div class="host-controls">
+      <button class="ghost" id="speakBtn">🔊 Read aloud</button>
+      <button class="ghost" id="skipBtn">Skip timer ⏭</button>
+      <button id="nextBtn" class="hidden">Next ▶</button>
+    </div>
+  </section>
+
+  <!-- 4. leaderboard -->
+  <section id="leaderboard" data-screen class="hidden center screen">
+    <h1 style="font-size:2.6rem;margin:0 0 20px">🏆 Leaderboard</h1>
+    <div class="board" id="board"></div>
+    <div class="host-controls" style="max-width:720px">
+      <button class="ghost" id="endBtn">End game</button>
+      <button id="nextQBtn">Next question ▶</button>
+    </div>
+  </section>
+
+  <!-- 5. final -->
+  <section id="final" data-screen class="hidden center screen">
+    <h1 style="font-size:2.8rem;margin:0" id="finalTitle"></h1>
+    <div class="podium" id="podium"></div>
+    <div class="board" id="finalBoard"></div>
+    <div class="host-controls" style="max-width:720px">
+      <button class="ghost" id="csvBtn">⬇ Download results (CSV)</button>
+      <button id="newGameBtn">New game</button>
+    </div>
+  </section>
+
+</div>
+<script src="/common.js"></script>
+<script src="/host.js"></script>
+</body>
+</html>
